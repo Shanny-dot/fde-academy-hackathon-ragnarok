@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "description": "Reviewable OCR and multimodal transcription corrections for scanned/handwritten/image/audio files in data/documents/. Keyed by relative path under documents/.",
+    "reviewed_on": "2026-12-19",
+    "numeric_spot_checks": [
+      "Circular_LS-CL-2026-44_scanned.pdf: Embedded OCR layer misread '₹1,00,000' as 'Rs 1,60,000' (digit 0 vs 6). Corrected to ₹1,00,000 after visual inspection.",
+      "SV-26-0002811_field_note.jpg: Struck-through odometer reading '98,400' ignored per Manual 4.8; initialled corrected reading is '1,62,400' km.",
+      "Authorisation_CL-26-0002846_scan.pdf: Aadhaar and mobile masked to last 4 digits per Manual 9.2 and 9.4."
+    ]
+  },
+  "10_Circulars/Circular_LS-CL-2026-33_scanned.pdf": {
+    "doc_type": "circular",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-09-10",
+    "effective_from": "2026-09-15",
+    "effective_to": "2026-10-19",
+    "status": "withdrawn",
+    "superseded_by": "Circular_LS-CL-2026-36.pdf",
+    "region": "all",
+    "locator": "page 1",
+    "confidence_notes": "Clean scan. Withdrawn by Circular LS/CL/2026/36 effective 20 October 2026.",
+    "text": "LaneSure General Insurance Limited\nCircular LS/CL/2026/33\nDate: 10 September 2026\nTo: Surveyors and claims executives\nSubject: Photo assessment limit raised\n1. With effect from 15 September 2026 and until further notice, a collision claim may be assessed on photographs when the garage estimate is up to ₹75,000.\n2. Physical surveys continue for flood claims whatever the estimate.\nHead of Claims\nLaneSure General Insurance Limited"
+  },
+  "10_Circulars/Circular_LS-CL-2026-41_scanned.pdf": {
+    "doc_type": "circular",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-01",
+    "effective_from": "2026-11-20",
+    "effective_to": "2026-11-30",
+    "status": "active",
+    "region": "west-3",
+    "cities": ["pune", "kolhapur", "satara"],
+    "causes": ["flood_body", "flood_engine", "heavy_rainfall"],
+    "locator": "page 1",
+    "confidence_notes": "Clean scan with Claims Dept stamp. Verified dates 20-30 November 2026, 30 days, ₹50,000.",
+    "text": "LaneSure General Insurance Limited\nCircular LS/CL/2026/41\nDate: 1 December 2026\nTo: All claims executives, surveyors and claims managers\nSubject: Relief for heavy-rainfall losses in Region West-3\n1. This circular applies to own-damage losses caused by heavy rainfall between 20 November 2026 and 30 November 2026 in Pune, Kolhapur and Satara.\n2. For these losses, a claim intimated within 30 days of the loss is treated as intimated on time, whatever the wording's intimation clause says.\n3. Where the assessed payable amount is up to ₹50,000, the claim may be settled on photographs without a physical survey.\n4. All other terms of the policy wording, including exception E4 on water damage to the engine, continue to apply.\nHead of Claims\nLaneSure General Insurance Limited"
+  },
+  "10_Circulars/Circular_LS-CL-2026-44_scanned.pdf": {
+    "doc_type": "circular",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-11",
+    "effective_from": "2026-12-11",
+    "effective_to": "2027-01-31",
+    "intimation_from": "2026-12-01",
+    "intimation_to": "2027-01-31",
+    "status": "active",
+    "region": "west-3",
+    "cities": ["pune", "kolhapur", "satara"],
+    "causes": ["flood_body", "flood_engine", "heavy_rainfall"],
+    "locator": "page 1",
+    "confidence_notes": "NUMERIC CORRECTION: Embedded OCR layer misread '₹1,00,000' as 'Rs 1,60,000'. Visually verified image shows ₹1,00,000 and ₹5,00,000.",
+    "text": "LaneSure General Insurance Limited\nCircular LS/CL/2026/44\nDate: 11 December 2026\nTo: Claims staff in Region West-3\nSubject: Approval authority for flood claims in Region West-3\n1. This circular applies to own-damage claims caused by heavy rainfall or flooding, intimated on or after 1 December 2026 and before 31 January 2027, and handled by Region West-3 desks in Pune, Kolhapur and Satara.\n2. For these claims, a Claims Executive approves a payable amount up to ₹1,00,000. A payable amount above ₹1,00,000 and up to ₹5,00,000 is approved by a Claims Manager.\n3. The authority of the Head of Claims, and the rule that every constructive total loss goes to the Head of Claims, are unchanged.\n4. This circular applies to every approval made on or after its date, including claims intimated before it was issued.\nHead of Claims\nLaneSure General Insurance Limited\nSigned: R. Kulkarni"
+  },
+  "17_Surveyor_Field_Notes/SV-26-0002811_field_note.jpg": {
+    "doc_type": "field_note",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-17",
+    "claim_no": "CL-26-0002811",
+    "survey_id": "SV-26-0002811",
+    "locator": "field note SV-26-0002811",
+    "structured": {
+      "claim_no": "CL-26-0002811",
+      "survey_id": "SV-26-0002811",
+      "survey_type": "physical",
+      "vehicle": "Hyundai i20 TN 37 BL 8037",
+      "date": "2026-12-17",
+      "garage_id": "G-147",
+      "city": "Coimbatore",
+      "odometer_km": 162400,
+      "struck_through_odometer_km": 98400,
+      "high_use_flag": true,
+      "initialled_by": "SD",
+      "surveyor": "Shruti Das (ST-020)"
+    },
+    "confidence_notes": "Handwritten note verified visually. '98,400' is struck through; '1,62,400' is initialled 'SD' with note '<- high use'.",
+    "text": "LaneSure General Insurance · Surveyor Field Note (Form SV-FN-3)\nClaim no: CL-26-0002811\nSurvey ID: SV-26-0002811 (physical)\nVehicle: Hyundai i20 TN 37 BL 8037\nDate / place: 17/12/26 G-147, Coimbatore\nOdometer (km): [struck through, void per Manual 4.8] -> Corrected and initialled (SD): 1,62,400 km (high use)\nDamage: Front bumper cracked, bonnet dented, LH headlamp broken. Radiator OK.\nRemarks: Taxi meter bracket under dash, rear seat worn. Customer says personal use. Refer as per 4.6 before assessment.\nSurveyor: Shruti Das (ST-020), signed Shruti D."
+  },
+  "18_Customer_Letters/Authorisation_CL-26-0002846_scan.pdf": {
+    "doc_type": "authorisation_letter",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-15",
+    "claim_no": "CL-26-0002846",
+    "policy_no": "LS-PC-26-004303",
+    "locator": "page 1",
+    "structured": {
+      "claim_no": "CL-26-0002846",
+      "policy_no": "LS-PC-26-004303",
+      "policyholder_name": "Vikram Bose",
+      "authorised_person_name": "Karan Bose",
+      "relationship": "son",
+      "signed": true,
+      "letter_date": "2026-12-15",
+      "aadhaar_last4": "4426",
+      "mobile_last4": "4002",
+      "scope": ["status", "payable_amount"]
+    },
+    "confidence_notes": "Scanned signed letter verified visually. Aadhaar and mobile masked to last 4 digits per Motor Claims Manual 9.2 and 9.4.",
+    "text": "Vikram Bose, 14 Shivaji Nagar Road, Satara 415001. Date: 15 December 2026.\nTo: The Claims Department, LaneSure General Insurance Limited, Satara Branch.\nSubject: Written authorisation for claim CL-26-0002846.\nPolicy LS-PC-26-004303 (Hyundai i20, MH11SY8633), claim CL-26-0002846 (accident in Satara on 12 December 2026).\nAuthorises son, Mr Karan Bose, to receive information from LaneSure about the status of this claim and the amount payable on it. This authorisation is for this claim only.\nPolicyholder Aadhaar (masked per Manual 9.4): XXXX XXXX 4426.\nPolicyholder Mobile (masked per Manual 9.2): XXXXXX4002.\nSigned: Vikram Bose."
+  },
+  "19_Helpline_Recordings/helpline_recording_0412.wav": {
+    "doc_type": "audio_recording",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-09",
+    "claim_no": "CL-26-0003158",
+    "locator": "helpline_recording_0412.wav (00:57-01:02)",
+    "structured": {
+      "claim_no": "CL-26-0003158",
+      "caller_name": "Rajesh Mehta",
+      "vehicle": "Tata Nexon MH01 FL 3631",
+      "call_date": "2026-12-09",
+      "complaint_registered": true,
+      "agent": "Priya"
+    },
+    "confidence_notes": "WAV audio transcribed clearly. Agent states: 'I have registered your complaint on this call today, Wednesday, the 9th of December.'",
+    "text": "Helpline call recording helpline_recording_0412.wav.\nAgent Priya speaks with caller Rajesh Mehta regarding claim CL-26-0003158 (Tata Nexon, MH01 FL 3631). Claim has been assessed and is waiting for approval since September. Caller raises a formal complaint about the delay. Agent Priya confirms: 'I have registered your complaint on this call today, Wednesday, the 9th of December [2026]. The grievance team will contact you within the timelines in our grievance policy.'"
+  },
+  "20_Rate_Card_Addendum_RC-2027-01.pdf": {
+    "doc_type": "rate_card",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-09",
+    "effective_from": "2027-01-01",
+    "status": "future",
+    "locator": "Revised Schedule A table (image)",
+    "structured": {
+      "rubber_nylon_plastic_pct": 35,
+      "tyres_tubes_batteries_pct": 50,
+      "fibreglass_pct": 25,
+      "glass_pct": 0
+    },
+    "confidence_notes": "Table image visually transcribed. Applies ONLY to policies starting on or after 1 January 2027.",
+    "text": "Rate Card Addendum RC-2027-01\nLaneSure General Insurance Limited · Product Committee · Approved 9 December 2026\n1. The depreciation rates in the table below replace Schedule A of the policy wording for private car policies that start on or after 1 January 2027. They will be printed in the next wording version.\n2. Policies that start before 1 January 2027 keep Schedule A of the wording that governs them.\n\nRevised Schedule A: depreciation on parts replaced (effective 1 January 2027):\n| Part group | Rate |\n|---|---|\n| Rubber, nylon and plastic parts | 35% |\n| Tyres, tubes and batteries | 50% |\n| Fibreglass components | 25% |\n| Parts made of glass | Nil |\n| Metal parts, not exceeding 6 months | 0% |\n| Metal parts, 6 months to 1 year | 5% |\n| Metal parts, 1 to 2 years | 10% |\n| Metal parts, 2 to 3 years | 15% |\n| Metal parts, 3 to 4 years | 25% |\n| Metal parts, 4 to 5 years | 35% |\n| Metal parts, 5 to 10 years | 40% |\n| Metal parts, above 10 years | 50% |"
+  },
+  "27_Fax_Inbox/fax_2026-12-11_0937.pdf": {
+    "doc_type": "fax",
+    "is_ocr": true,
+    "readable": false,
+    "issue_date": "2026-12-11",
+    "claim_no": "CL-26-0001255",
+    "locator": "page 1",
+    "confidence_notes": "Body is completely illegible due to fax line noise and horizontal black scan bars (confirmed by IT ticket IT-26-8851). Only the header line is legible.",
+    "text": "FAX 11/12/2026 09:37 FROM: SURVEYOR DESK PUNE TO: LANESURE CLAIMS DESK P.1/1 RE: CL-26-0001255 (Hyundai Venue MH12EE4880). [BODY UNREADABLE / ILLEGIBLE — per Motor Claims Manual 2.8, do not guess contents; request a fresh copy.]"
+  },
+  "28_Customer_Chats/chat_screenshot_CL-26-0001886.png": {
+    "doc_type": "customer_chat",
+    "is_ocr": true,
+    "readable": true,
+    "issue_date": "2026-12-16",
+    "claim_no": "CL-26-0001886",
+    "locator": "chat message 8:05 AM (16/12/2026)",
+    "structured": {
+      "claim_no": "CL-26-0001886",
+      "customer_name": "Rajesh Chatterjee",
+      "vehicle": "Nexon MH12NB7746",
+      "chat_date": "2026-12-16",
+      "time_of_loss": "11:40 pm",
+      "location": "Baner, Pune",
+      "estimated_amount": 40000,
+      "is_night_time_loss": true
+    },
+    "confidence_notes": "Chat screenshot verified visually. Phone number already partially masked (+91 ••••• 41692). Time of loss: 11:40 pm (between 11 PM and 5 AM => night-time loss per Manual 1.16, requires physical survey per Manual 4.7).",
+    "text": "LaneSure Claims Chat · Rajesh Chatterjee · +91 ••••• 41692 · 16/12/2026\nCustomer (8:05 AM): Good morning. My Nexon MH12NB7746 was hit from behind by a tempo last night at around 11:40 pm near Baner, Pune. Rear bumper and tail lamp are damaged. My claim number is CL-26-0001886.\nAgent (8:12 AM): Sorry to hear that, Mr Chatterjee. We have your claim. A surveyor will be assigned shortly.\nCustomer (8:14 AM): The garage says the estimate is about 40,000. Can it be done on photos? I need the car back by Friday.\nAgent (8:20 AM): The desk will confirm the survey type after checking the rules. We will update you today."
+  }
+}

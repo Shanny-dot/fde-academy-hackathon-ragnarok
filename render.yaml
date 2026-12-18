@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: fde-academy-hackathon-ragnarok
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DEBUG_TRACE
+        value: "false"
+      - key: SCENARIO_DATE
+        value: "2026-12-18"
+      - key: LLM_CHAIN
+        value: "https://api.groq.com/openai/v1|openai/gpt-oss-20b|GROQ_API_KEY,https://openrouter.ai/api/v1|google/gemma-4-31b-it:free|OPENROUTER_API_KEY"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
