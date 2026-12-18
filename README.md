@@ -7,7 +7,8 @@ A grounded, role-aware motor insurance claims assistant for **LaneSure General I
 | | |
 |---|---|
 | Live assistant | https://fde-academy-hackathon-ragnarok-vwoz.onrender.com/ask · Docs: https://fde-academy-hackathon-ragnarok-vwoz.onrender.com/docs · Dashboard & Voice UI: https://fde-academy-hackathon-ragnarok-vwoz.onrender.com/ |
-| Video walkthrough | `[add unlisted video link, 8–10 minutes]` |
+| Video walkthrough | [LaneSure_RAGnarok_Explainer.mp4](docs/LaneSure_RAGnarok_Explainer.mp4) (NotebookLM explainer) |
+| Architecture deck | [LaneSure_Claims_Intelligence_Slides.pdf](docs/LaneSure_Claims_Intelligence_Slides.pdf) (8-slide overview) |
 | Team | Shantanu Fadnavis (`@Shanny-dot`) |
 
 ## What it does
